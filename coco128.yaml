@@ -1,0 +1,6 @@
+train: C:/xampp/htdocs/Real-Time-Detection-of-Helmet-Violations-and-Capturing-Bike-Numbers-from-Number-Plates-main/train/images
+val: C:/xampp/htdocs/Real-Time-Detection-of-Helmet-Violations-and-Capturing-Bike-Numbers-from-Number-Plates-main/val/images
+
+nc: 4
+
+names: ["with helmet", "without helmet", "rider", "number plate"]
